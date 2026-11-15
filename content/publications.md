@@ -4,6 +4,10 @@ url: "/publications/"
 ---
 
 **2026**  
+Petry, S.; Kristinsson, M.; Dohn, A. O.; Møller, K. B.; Selenius, E.; Levi, G. Simulated Solvation Dynamics of a Photoexcited Organic Molecule and the Associated Time-Resolved X-ray Scattering Signal. _arXiv_ 2026. [DOI:10.48550/arXiv.2610.22147](https://doi.org/10.48550/arXiv.2610.22147)
+
+Dohn, A. O.; Llorena Prieto, D.; Selenius, E.; Haubro, M.; Haldrup, K.; Møller, K. B.; Levi, G.; Nielsen, M. M. Vicem: Automating Molecular Mechanics Modeling of Solvation Dynamics with Applications to Time-Resolved X-ray Scattering. _ChemRxiv_ 2026. [DOI:10.26434/chemrxiv.15008382/v3](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15008382/v3)
+
 Restaino, L.; Gamboni, G.; Selenius, E.; Levi, G. Orbital-Optimized Density Functional Calculations of Excited Electronic States: Recent Advances and Perspectives. _arXiv_ 2026. [DOI:10.48550/arXiv.2606.13654](https://doi.org/10.48550/arXiv.2606.13654)
 
 Restaino, L.; Llorena Prieto, D.; John, J.; Schmerwitz, Y. L. A.; Jónsson, E. Ö.; Levi, G. Excited-State Properties Beyond the Excitation Energy from Orbital-Optimized Density Functional Calculations II: Absorption Spectra. _arXiv_ 2026. [DOI:10.48550/arXiv.2606.13243](https://doi.org/10.48550/arXiv.2606.13243)
