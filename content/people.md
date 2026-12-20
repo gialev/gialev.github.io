@@ -62,6 +62,16 @@ University of Trieste
 [ORCID](https://orcid.org/0000-0003-3860-8014) &nbsp; [Web of Science](https://www.webofscience.com/wos/author/record/34706748)  
 <br>
 **E-mail**: simon.petry@units.it
+<div style="clear: both;"></div>
+<br>
+
+<img src="../img/portrait_placeholder.png"
+     alt=""
+     style="width: 180px; height: 215px; float: left; margin-right: 30px;">
+
+#### Kerstin Mitterer
+University of Trieste<br>
+**E-mail**: <kerstin.mitterer@units.it>
 
 <div style="clear: both; margin-bottom: 55px;"></div>
 
@@ -92,6 +102,16 @@ University of Trieste
 [Google Scholar](https://scholar.google.com/citations?user=wBTrhs8AAAAJ&hl=it)  
 <br>
 **E-mail**: giulia.gamboni@units.it
+<div style="clear: both;"></div>
+<br>
+
+<img src="../img/portrait_placeholder.png"
+     alt=""
+     style="width: 180px; height: 215px; float: left; margin-right: 30px;">
+
+#### Egor Nosach
+University of Trieste<br>
+**E-mail**: <egor.nosach@studenti.units.it>
 
 <div style="clear: both; margin-bottom: 55px;"></div>
 
