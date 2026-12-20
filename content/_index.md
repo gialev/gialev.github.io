@@ -22,9 +22,9 @@ We are part of:
 
 ## News
 
-* **November 2026**, Egor Nosach joins the group as a PhD student at the University of Trieste. He has a Master degree from Lomonosov Moscow State University. Welcome Egor!
+* **November 2026**, [Egor Nosach](/people/#egor-nosach) joins the group as a PhD student at the University of Trieste. He has a Master degree from Lomonosov Moscow State University. Welcome Egor!
 
-* **September 2026**, Kerstin Mitterer joins the group as a postdoctoral researcher at the University of Trieste after completing her PhD in Martin M. Nielsen's group at DTU. 
+* **September 2026**, [Kerstin Mitterer](/people/#kerstin-mitterer) joins the group as a postdoctoral researcher at the University of Trieste after completing her PhD in Martin M. Nielsen's group at DTU.
 Welcome Kerstin!
 
 * **July 2026**: We advertised a PhD position in our group at the University of Trieste.
